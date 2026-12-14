@@ -1,0 +1,7 @@
+* text=auto
+*.lean text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+lean-toolchain text eol=lf
+lake-manifest.json text eol=lf
