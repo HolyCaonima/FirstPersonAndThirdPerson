@@ -1,18 +1,24 @@
 # First Person and Third Person
 
+## 核心目标 · Research aim
+
+**建立一套关于「表示、关系、视角和不变量」的统一数学理论，并尝试从中自然地推导出第一人称与主观体验。**
+
+Our aim is to develop a unified mathematical theory of **representations, relations, perspectives, and invariants**, and to investigate whether first-person perspective and subjective experience follow naturally from its principles.
+
 [中文研究指南](docs/START.zh-CN.md) · [Mathematical framework](notes/2026-12-14-stage-03.md) · [Lean library](Perspective.lean)
 
-A working research notebook on a possible meta-structural account of representation, perspective, invariance, and subjective experience.
+## Research program
 
-The central suspicion is that many apparently unrelated phenomena in mathematics, algorithms, physics, and consciousness research repeatedly instantiate a common family of structures:
+Three questions guide the project.
 
-- one underlying relational object admits multiple presentations;
-- transformations move between presentations;
-- some structure is invariant under those transformations;
-- different presentations make different primitives explicit or implicit;
-- local/global, process/object, observer-relative/observer-neutral, and first-person/third-person distinctions may be special cases of this more general pattern.
+1. **What survives a change of representation?** A relational structure can admit different presentations. Which transformations connect them, which properties remain invariant, and what becomes accessible or hidden?
+2. **How can a first-person perspective arise within a system?** Under what conditions does the system's own organization give rise to a distinction between “here” and “elsewhere” or “self” and “other”?
+3. **What could explain subjective experience?** Given such a perspective, which relations follow from it, and what would justify identifying any of them with what experience feels like?
 
-The project is deliberately **not** yet a theory of consciousness. The immediate goal is to formalize the meta-language first: objects as relational profiles, relations between relations, classes of transformations, invariants, obstructions, and perspectival pointing. Consciousness is then treated as a test case: if first-person structure falls out naturally from this framework, the hard problem may be partly a problem of representation and perspectival structure rather than a search for a special physical substance.
+The first question spans mathematics, algorithms and physics. For example, can one theorem explain both the passage from local to global descriptions and the passage from observer-relative to observer-neutral ones? To test that possibility, we need to specify exactly what each transformation preserves or loses. The other two questions ask how far those results can take us toward a theory of consciousness. Both remain open.
+
+**What counts as a derivation?** Each model must distinguish what it takes as input from what it establishes. Supplying a point $p$ lets us study the consequences of a perspective. Its origin still needs an explanation. Likewise, writing $\Phi_p$ for a family of relations leaves open why any of them would have phenomenal character.
 
 ## Current working hypothesis
 
